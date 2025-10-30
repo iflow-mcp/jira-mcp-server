@@ -1,8 +1,7 @@
 {
-  "name": "jira_communication_server",
+  "name": "@iflow-mcp/jira-mcp-server",
   "version": "0.2.0",
   "description": "Talk to jira",
-  "private": true,
   "type": "module",
   "bin": {
     "Jira communication server": "./build/index.js"
