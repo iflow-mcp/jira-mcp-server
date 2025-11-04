@@ -11,9 +11,9 @@ import {
 /**
  * Configure your Jira instance credentials and URL.
  */
-const JIRA_URL = process.env.JIRA_URL;
-const JIRA_API_MAIL = process.env.JIRA_API_MAIL;
-const JIRA_API_KEY = process.env.JIRA_API_KEY;
+const JIRA_URL = process.env.JIRA_BASE_URL;
+const JIRA_API_MAIL = process.env.JIRA_USERNAME;
+const JIRA_API_KEY = process.env.JIRA_API_TOKEN;
 
 /**
  * Create an MCP server to handle JQL queries.
